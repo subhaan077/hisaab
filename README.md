@@ -14,6 +14,8 @@ Hisaab helps roommates and friends answer one question after a shared expense �
 
 **Android 8.0+** · English, Roman Urdu and Urdu · PKR, USD, EUR and GBP
 
+**[Version 2.2.1](https://github.com/subhaan077/hisaab/releases/tag/v2.2.1)** keeps instalments visible when a new bill changes the balance. If you owed Rs. 1,000, paid Rs. 500 and then shared another Rs. 200 expense equally with the same friend who covered it, you now owe Rs. 600. Payments shows the Rs. 500 paid and the extra Rs. 100 separately.
+
 [Read the case study](https://subhaan077.github.io/hisaab.html) · [Watch the 30-second walkthrough](https://subhaan077.github.io/hisaab.html#demo)
 
 ## Inside Hisaab
