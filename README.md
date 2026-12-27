@@ -14,6 +14,16 @@ Hisaab helps roommates and friends answer one question after a shared expense 鈥
 
 **Android 8.0+** 路 English, Roman Urdu and Urdu 路 PKR, USD, EUR and GBP
 
+## Inside Hisaab
+
+<p align="center">
+  <a href="screenshots/khata-phone-light-home.jpg"><img src="screenshots/khata-phone-light-home.jpg" width="31%" alt="Personal balance and payment arrows"></a>
+  <a href="screenshots/khata-phone-dark-expense.jpg"><img src="screenshots/khata-phone-dark-expense.jpg" width="31%" alt="Quick chai expense in dark mode"></a>
+  <a href="screenshots/khata-phone-light-payments.jpg"><img src="screenshots/khata-phone-light-payments.jpg" width="31%" alt="Pending payments with a partial repayment"></a>
+</p>
+
+[Explore all 70 screen captures](GALLERY.md) 路 [Desktop view](screenshots/khata-desktop-dark-payments.jpg) 路 [Roman Urdu](screenshots/khata-phone-light-roman.jpg) 路 [Urdu](screenshots/khata-phone-light-urdu.jpg)
+
 ## A hostel mess bill, from dinner to payday
 
 Ali pays **Rs. 3,000** for dinner with Ahmed and Hassan. They split the bill equally. Ali has covered his own Rs. 1,000 share, so only two people need to pay him back.
