@@ -51,7 +51,7 @@ Ali is still owed **Rs. 1,700** in the screenshots. Ahmed’s Rs. 700 is one par
 
 ```mermaid
 flowchart TD
-  UI[React interface in Android WebView] --> Logic[TypeScript ledger]
+  UI[React interface in Android WebView] --> Logic[JavaScript ledger]
   Logic --> Records[(Local records)]
   Records --> Backup[Optional file backup]
   Logic --> Statement[Monthly statement]
@@ -83,4 +83,4 @@ For a monthly khata, open **Payments → Monthly statement** to review the openi
 
 ---
 
-Built by [Subhaan](https://github.com/subhaan077) with React, TypeScript and Java for Android. This repository hosts the public guide and Android releases. The application source is private.
+Built by [Subhaan](https://github.com/subhaan077) with React, JavaScript and Java for Android. This repository hosts the public guide and Android releases. The application source is private.
