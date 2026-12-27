@@ -14,6 +14,8 @@ Hisaab helps roommates and friends answer one question after a shared expense �
 
 **Android 8.0+** · English, Roman Urdu and Urdu · PKR, USD, EUR and GBP
 
+[Read the case study](https://subhaan077.github.io/hisaab.html) · [Watch the 30-second walkthrough](https://subhaan077.github.io/hisaab.html#demo)
+
 ## Inside Hisaab
 
 <p align="center">
@@ -31,9 +33,9 @@ Ali pays **Rs. 3,000** for dinner with Ahmed and Hassan. They split the bill equ
 | Who pays whom | Share owed | Paid so far | Remaining |
 | --- | ---: | ---: | ---: |
 | Ahmed → Ali | Rs. 1,000 | Rs. 300 | **Rs. 700** |
-| Hassan → Ali | Rs. 1,000 | Rs. 1,000 | **Rs. 0** |
+| Hassan → Ali | Rs. 1,000 | Rs. 0 | **Rs. 1,000** |
 
-Ali is still owed **Rs. 700**. At the end of the month, the roommates can carry that balance into their next khata. The new month starts with **Rs. 0 spent** because dinner was already counted last month.
+Ali is still owed **Rs. 1,700** in the screenshots. Ahmed’s Rs. 700 is one part of that total. The additional Rs. 200 shown in the payment preview is an unsaved draft. At the end of the month, the roommates can carry that balance into their next khata. The new month starts with **Rs. 0 spent** because dinner was already counted last month.
 
 ## Where it helps
 
@@ -44,6 +46,18 @@ Ali is still owed **Rs. 700**. At the end of the month, the roommates can carry 
 | Rent and WiFi come due every month | Select **Repeat monthly** on an equal group expense. Review each bill before it counts. |
 | A roommate moves out | Remove them from future splits while keeping their past expenses and outstanding balance. |
 | Someone pays in instalments | Use **Payments → Partial payment** for each amount received. Use **Undo payment** to correct a mistake. |
+
+## Inside the offline ledger
+
+```mermaid
+flowchart TD
+  UI[React interface in Android WebView] --> Logic[TypeScript ledger]
+  Logic --> Records[(Local records)]
+  Records --> Backup[Optional file backup]
+  Logic --> Statement[Monthly statement]
+```
+
+A khata groups members, expenses and repayments. Payments reduce outstanding balances without changing the original dinner cost. Carrying balances forward locks the old ledger. The [release notes](https://github.com/subhaan077/hisaab/releases/latest) describe verification and remaining device tests.
 
 ## Start your first khata
 
