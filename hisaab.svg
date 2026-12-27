@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="358" viewBox="0 0 1080 358" role="img" aria-labelledby="title desc">
+  <title id="title">Hisaab · Offline expense sharing for Android</title>
+  <desc id="desc">Illustrated example. Ahmed owes Ali Rs. 1,000, pays Rs. 300, and has Rs. 700 left.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".3">
+      <stop stop-color="#06372f"/>
+      <stop offset="1" stop-color="#045c4d"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1080" height="358" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <rect width="1080" height="358" fill="url(#bg)"/>
+    <g fill="none" stroke="#7af2c4" opacity=".16" stroke-width="2">
+      <circle cx="877" cy="76" r="280"/><circle cx="877" cy="76" r="310"/>
+      <circle cx="877" cy="76" r="340"/><circle cx="877" cy="76" r="370"/>
+    </g>
+    <rect x="56" y="54" width="64" height="64" rx="18" fill="#72efbd"/>
+    <path d="M73 79H102M73 93H94" stroke="#06372f" stroke-width="6" stroke-linecap="round"/>
+    <text x="141" y="94" fill="#a4f5d3" font-size="21" font-weight="600" letter-spacing="3">ANDROID  /  OFFLINE</text>
+    <text x="50" y="216" font-size="100" font-weight="700" fill="white" letter-spacing="-4">Hisaab</text>
+    <text x="56" y="273" font-size="30" fill="#e0f7ef">Split expenses. Stay friends.</text>
+    <rect x="559" y="42" width="466" height="274" rx="23" fill="#fff"/>
+    <text x="592" y="87" font-size="19" letter-spacing="2" font-weight="600" fill="#546763">HOSTEL MESS</text>
+    <g fill="#142e2a" font-weight="700" font-size="33">
+      <text x="591" y="140">Ahmed</text>
+      <path d="M747 129H837M826 118L837 129L826 140" fill="none" stroke="#007957" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="990" y="140" text-anchor="end">Ali</text>
+    </g>
+    <g font-size="22" fill="#485b58">
+      <text x="592" y="190">Due Rs. 1,000</text>
+      <text x="991" y="190" text-anchor="end">Paid Rs. 300</text>
+    </g>
+    <rect x="592" y="208" width="400" height="11" rx="5.5" fill="#deede7"/>
+    <rect x="592" y="208" width="120" height="11" rx="5.5" fill="#078361"/>
+    <g fill="#00654b" font-weight="700">
+      <text x="592" y="274" font-size="25">Remaining</text>
+      <text x="992" y="274" text-anchor="end" font-size="36">Rs. 700</text>
+    </g>
+  </g>
+</svg>
